@@ -5,6 +5,10 @@ Notable changes to `pybricks-service`. The format is based on
 
 ## [Unreleased]
 
+### Fixed
+
+- Windows: RFCOMM hubs were missed if a device was paired via another adapter.
+
 ## [1.0.0b4] - 2026-11-25
 
 ### Changed
